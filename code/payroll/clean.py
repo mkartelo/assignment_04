@@ -49,7 +49,7 @@ def parse_hours(value) -> float:
       of an hour, not 45 hours, and `test_parse_hours` will tell you.
     """
     if pd.isna(value):
-      return 0.0
+        return 0.0
 
     text = str(value).strip().lower()
 
@@ -96,7 +96,7 @@ def clean_currency(value) -> float:
       is not an accident — cleaning currency is something every pipeline does.
     """
     if pd.isna(value):
-      return 0.0
+        return 0.0
 
     try:
         text = str(value).strip().replace("$", "").replace(",", "")
